@@ -1,26 +1,23 @@
-<?php
-
-
 //? Parmi ces notations laquelle est la correcte pour créer un array VIDE
 
-//TODO : 1 - $array = []; 
-//TODO : 2 - $array = array(); 
-//TODO : 3 - $array = [1]; 
+//TODO : 1 - $array = [];
+//TODO : 2 - $array = array();
+//TODO : 3 - $array = [1];
 
 //! 1 & 2
 
 //? Quel est la méthode la plus efficace pour parcourir un tableau / array ?
 
-//TODO : 1 - une boucle for; 
-//TODO : 2 - une boucle while; 
-//TODO : 3 - une boucle foreach; 
+//TODO : 1 - une boucle for;
+//TODO : 2 - une boucle while;
+//TODO : 3 - une boucle foreach;
 
 //! 3
 
 //? Qu'est qu'une requête GET - Une requête HTTP ?
 
-//TODO : 1 - une requête de récupération d'une page; 
-//TODO : 2 - une requête de modification d'une page; 
+//TODO : 1 - une requête de récupération d'une page;
+//TODO : 2 - une requête de modification d'une page;
 //TODO : 3 - un array;
 
 //! 1
@@ -57,7 +54,7 @@
 
 //? Qu'est ce que la RGPD ??
 
-//TODO : 1 - Une reglementation concernant les 
+//TODO : 1 - Une reglementation concernant les
 //TODO informations personnelles des utilisateurs
 //TODO : 2 - Une loi qui n'existe majoritairement qu'en Europe
 //TODO : 3 - Un truc casse-pieds
