@@ -1,13 +1,16 @@
 <?php
 
+require_once __DIR__.'/config.php';
+
 $jour = $_GET["jour"] ?? "";
 
 //? La partie qui contient mes données
-include_once __DIR__."/donnees.php";
+include_once PROJECT_ROOT."/donnees.php";
 
 $exercicesFiltres = [];
 
-if($jour == '' || $jour == 1 || $jour == 2){
+// if($jour == '' || $jour == 1 || $jour == 2){
+if($jour == '' || ($jour >= 1 && $jour <= 4)){
     foreach($exercices as $exercice){
         if($jour == '' || $jour == $exercice["jour"]){
             $exercicesFiltres[] = $exercice;
@@ -35,7 +38,7 @@ if($jour == '' || $jour == 1 || $jour == 2){
 
 //? La partie qui contient ma barre de navigation
 // include __DIR__."/fragments/navbar.php"; //? Inclus le fichier sur celui-ci
-include_once __DIR__."/fragments/navbar.php"; //? IDEM, mais une seule fois
+include_once PROJECT_ROOT."/fragments/navbar.php"; //? IDEM, mais une seule fois
 // require __DIR__."/fragments/navbar.php";//? Inclus le fichier OBLIGATOIREMENT sur celui-ci
 // require_once __DIR__."/fragments/navbar.php";//? IDEM, mais une seule fois
 
@@ -47,7 +50,7 @@ if(count($exercicesFiltres) === 0){
 <ul>
     <?php foreach($exercicesFiltres as $exercice){ ?>
     <li>
-        <a href="exercices/<?php echo $exercice["fichier"]; ?>">
+        <a href="<?php echo BASE_URL; ?>/exercices/<?php echo $exercice["fichier"]; ?>">
             <?php echo $exercice["nom"]; ?>
         </a>
     </li>
@@ -62,4 +65,4 @@ if(isset($messageFiltre) && $messageFiltre !== ""){
 
 //? La partie qui contient mon footer
 
-require_once __DIR__."/fragments/footer.php";//? IDEM, mais une seule fois
+require_once PROJECT_ROOT."/fragments/footer.php";//? IDEM, mais une seule fois
