@@ -1,7 +1,5 @@
 <?php
 
-require __DIR__."/config.php";
-
 //? J'instancie une nouvelle connexion à ma database
 //? Ici il y a quelques signaux, d'abord PDO est la classe que j'utilise pour connecter PHP à une DB
 //? Pour créer une nouvelle connexion, je dois utiliser new PDO()
@@ -17,8 +15,8 @@ $pdo = new PDO("sqlite:".DB_PATH);
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
 $pdo->exec("CREATE TABLE IF NOT EXISTS colors (
-    id INTEGER PRIMARY KEY,
-    colorName TEXT NOT NULL,
-    colorHex TEXT NOT NULL
-    )"
-);
+     id INTEGER PRIMARY KEY,
+     colorName TEXT NOT NULL,
+     colorHex TEXT NOT NULL
+     )"
+ );
